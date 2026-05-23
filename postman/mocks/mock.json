@@ -3,7 +3,7 @@
   "version": 1,
   "name": "SafeStar Service API Mock",
   "protocol": "http",
-  "port": 4500,
+  "port": 4501,
   "mockSrc": "./mock.js",
   "autoRestartOnChange": true,
   "logging": {
